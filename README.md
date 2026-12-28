@@ -68,7 +68,7 @@ Wood species classification project using computer vision and EfficientFormerV2,
 
 Selected course completions, badges, and technical activities from:
 
-**Amazon Web Services (AWS)** · **Cisco Networking Academy** · **Dev Senior Code** · **DUBAI FUTURE FOUNDATION** · **GoHacking** · **IEEE Region 9** · **MathWorks** · **Microsoft**
+**Amazon Web Services (AWS)** · **Cisco Networking Academy** · **Dassault Systèmes** · **Dev Senior Code** · **DUBAI FUTURE FOUNDATION** · **GoHacking** · **IEEE Region 9** · **MathWorks** · **Microsoft**
 
 <details>
 <summary><strong>View selected credentials</strong></summary>
@@ -86,6 +86,11 @@ Selected course completions, badges, and technical activities from:
 - Data Analytics Essentials
 - Introduction to Modern AI
 - Discovering Entrepreneurship
+
+**Dassault Systèmes**
+
+- SOLIDWORKS Design Professional (CSWP)
+- DraftSight Professional - 2D Design and Drafting
 
 **Dev Senior Code**
 
