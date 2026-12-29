@@ -4,7 +4,7 @@
 
 **Full-Stack Developer · Software Engineering Student**
 
-Ibarra, Ecuador · [LinkedIn](https://www.linkedin.com/in/said-cotacachi/) · [GitHub](https://github.com/1Said2)
+Ibarra, Ecuador · [LinkedIn](https://www.linkedin.com/in/said-cotacachi/) · [GitHub](https://github.com/1Said2) · [Portfolio](https://1said2.github.io/1Said2/)
 
 Software Engineering student at Universidad Técnica del Norte (UTN), focused on full-stack development, software architecture, and data-driven solutions. I build applications with Laravel, React, Vue.js and TypeScript, working with REST and GraphQL APIs, relational databases, authentication, and role-based access control. My professional experience includes manual and exploratory QA, software development and third-party integrations.
 
