@@ -48,6 +48,13 @@ Wood species classification project using computer vision and EfficientFormerV2,
 **Stack:** PyTorch · EfficientFormerV2 · FastAPI · Flutter  
 **Code:** [Mobile app](https://github.com/1Said2/wood_lens)
 
+### AI-Assisted Professional Profile &amp; Credential Management System
+
+AI-assisted, Git-based system for professional profile and credential management, with automated public portfolio generation and hash-verified Windows file synchronization.
+
+**Stack:** Python · Git · GitHub Actions · GitHub Pages · PowerShell · Windows Batch  
+**Code:** —
+
 ## Awards & achievements
 
 - **1st Place – DevXtreme 1.0 Programming Contest** — Programming competition · Novatos con Actitud team · 2025
