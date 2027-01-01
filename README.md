@@ -57,7 +57,7 @@ AI-assisted, Git-based system for professional profile and credential management
 
 ## Awards & achievements
 
-- **1st Place – DevXtreme 1.0 Programming Contest** — Programming competition · Novatos con Actitud team · 2025
+- **1st Place – DevXtreme 1.0 Programming Contest** — Programming competition · Novatos con Actitud team · 2024
 - **3rd Place – DevIAthon AgroTech Track** — 36-hour hackathon · AgroTech category · UPEC · May 2026
 
 ## Experience
